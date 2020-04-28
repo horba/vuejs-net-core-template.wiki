@@ -5,7 +5,8 @@ The development process uses the GIT and the following approach for branches nam
 * **dev** - the name for branch that includes all the current features and fixes after testing. It is considered to be stable version, but may contain some issues. Any changes to develop should go through merge-requests.
 
 * For **bugfixes** we do use naming **fix/NNNN** where NNNN is the issue number
-Features uses name **feature/NNNN** in the same way as bugfixes. 
+
+* **Features** uses name **feature/NNNN** in the same way as bugfixes. 
 
 The development cycle should go from issue creating, creating branch with correct name. After end of development, the source code should be pushed to the remote server under the same name, as the local branch, the pull request should be created to develop branch. After merge to develop branch should be deleted and related issue should be moved to "closed" state.
 
